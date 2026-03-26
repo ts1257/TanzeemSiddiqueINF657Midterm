@@ -1,33 +1,86 @@
-# React Native Task Manager
+# TanzeemSiddiqueINF657Midterm
 
-This project is a React Native Task Manager application built using Expo and React Navigation. The app allows users to view a list of tasks, see detailed information for each task, and mark tasks as completed. The project demonstrates the use of reusable components, navigation, state management, styling, and debugging in React Native.
+INF657 Midterm Project - React Native Task Manager App
+
+## Overview
+
+This project is a fully functional Task Manager mobile application built using React Native.  
+It demonstrates core concepts such as components, props, state management, navigation, and styling.
+
+---
 
 ## Features
 
-- Display a list of tasks with title, description, and image
-- Scrollable task list using FlatList
-- Reusable TaskCard component
-- Navigation between Home screen and Task Details screen
-- Detailed task view with additional information
-- Mark tasks as completed
-- Dynamic UI updates based on task completion
-- Responsive layout using Flexbox
-- Styled UI with margins, padding, shadows, and rounded corners
-- Debugging with console logs
-- Fast Refresh support during development
+### Task List
+
+- Displays tasks using FlatList
+- Shows:
+  - Title
+  - Description
+  - Category
+  - Image
+- Responsive layout for different screen sizes
+
+### Task Details Screen
+
+- Navigate to detailed view when a task is selected
+- Displays:
+  - Title
+  - Description
+  - Category
+  - Date & Time
+  - Image
+- Allows marking task as completed
+
+### Add New Task
+
+- Add tasks using:
+  - TextInput (title & description)
+  - DropDownPicker (category)
+  - DateTimePicker (date & time)
+- New task is added dynamically to the list
+
+### Task Completion
+
+- Tasks can be marked as completed
+- UI updates immediately
+
+### Task Deletion
+
+- Swipe-to-delete using Swipeable from gesture handler
+- Task is removed instantly from the list
+
+### Styling
+
+- Styled using StyleSheet.create()
+- Uses Flexbox layout
+- Includes:
+  - Cards
+  - Shadows / elevation
+  - Padding & spacing
+  - Clean typography
+
+### Debugging
+
+- Console logs used to trace actions
+- Fast Refresh used during development
+
+---
 
 ## Technologies Used
 
 - React Native
-- Expo
 - React Navigation
-- JavaScript
-- Flexbox for layout
+- react-native-gesture-handler
+- react-native-dropdown-picker
+- @react-native-community/datetimepicker
+
+---
 
 ## Project Structure
 
 ```
-TanzeemSiddiqueINF657Proj1
+TanzeemSiddiqueINF657Midterm/
 │
 ├── App.js
 ├── app.json
@@ -35,68 +88,48 @@ TanzeemSiddiqueINF657Proj1
 ├── package.json
 ├── README.md
 │
-├── assets
-│   └── images
+├── assets/
 │
-├── components
+├── components/
 │   ├── Button.js
 │   ├── Header.js
 │   ├── Profile.js
 │   └── TaskCard.js
 │
-├── data
+├── data/
 │   └── tasks.js
 │
-└── screens
+└── screens/
+    ├── AddTaskScreen.js
     ├── HomeScreen.js
     ├── ProfileScreen.js
     └── TaskDetailsScreen.js
 ```
 
-## Installation and Setup
+---
 
-To run this project locally, follow these steps:
+## How to Run the Project
 
-### 1. Clone the repository
+1. **Install dependencies:**
 
-git clone https://github.com/ts1257/TanzeemSiddiqueINF657Proj1.git
+   ```
+   npm install
+   ```
 
-### 2. Navigate to the project folder
+2. **Start the development server:**
 
-cd TanzeemSiddiqueINF657Proj1
+   ```
+   npx expo start
+   ```
 
-### 3. Install dependencies
+3. **Run on:**
+   - Android Emulator
+   - iOS Simulator
+   - Physical device (Expo Go)
 
-npm install
-
-### 4. Start the Expo development server
-
-npx expo start
-
-## Running the Application
-
-After starting the Expo server, you can run the application using:
-
-- **Expo Go App (Recommended)**  
-  Scan the QR code with the Expo Go mobile app.
-
-- **Web Version**
-  Press `w` in the terminal.
-
-- **Android Emulator**
-  Press `a` in the terminal.
-
-- **iOS Simulator (Mac only)**
-  Press `i` in the terminal.
-
-## Debugging
-
-The application includes console logging for debugging task navigation and completion events. Chrome Developer Tools can be used to monitor logs and debug the application.
+---
 
 ## Author
 
-Tanzeem Siddique
-
-## Course
-
-INF 657 – Mobile Web Development
+Tanzeem Siddique  
+INF657 Mobile Web Development II
